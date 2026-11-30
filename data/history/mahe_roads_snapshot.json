@@ -1,12 +1,12 @@
 {
   "island": "Mahé, Seychelles",
   "osm_relation_id": 9435209,
-  "snapshot_created_utc": "2026-11-12T22:48:48.205669+00:00",
-  "way_count": 2855,
+  "snapshot_created_utc": "2026-11-30T12:35:28.221866+00:00",
+  "way_count": 2799,
   "ways": {
     "27626437": {
       "version": 64,
-      "signature": "31c84ac3c2fd4595b6b8c4a0c904f62fa4687a14fdc9a32593b3303f9f3ab927",
+      "signature": "aa06cb24906b9aefe08706949acef886b528a779e2c1764f659de586222a5f90",
       "name": "East Coast Road",
       "road_class": "primary",
       "last_edited_utc": "2024-05-26T21:28:47Z"
@@ -145,11 +145,11 @@
       "last_edited_utc": "2022-01-02T00:14:44Z"
     },
     "34486947": {
-      "version": 39,
-      "signature": "dd3e0cd49ce3ace8bfa12de00ff50bd98765b9ccac80b8bb827a8c97bdf2437a",
+      "version": 38,
+      "signature": "4dec14585cafddf25fd0be2df58ff524f484b9ac3fd8dc4cfa711acb3b566fe3",
       "name": "La Misère Road",
       "road_class": "secondary",
-      "last_edited_utc": "2026-10-17T13:46:23Z"
+      "last_edited_utc": "2025-03-22T16:40:20Z"
     },
     "34493807": {
       "version": 16,
@@ -250,11 +250,11 @@
       "last_edited_utc": "2021-12-28T00:43:43Z"
     },
     "37518921": {
-      "version": 11,
-      "signature": "c0ce7c380194a466b722cf1e14659427914d8f728574ffe0254643c6a96df9d8",
+      "version": 10,
+      "signature": "fde0e6e1ce0d55a0c0e39e6b7a90045ba2f7fc9b727923e0c7070375304b905e",
       "name": "Coral Strand Road",
       "road_class": "residential",
-      "last_edited_utc": "2026-10-05T12:37:39Z"
+      "last_edited_utc": "2021-12-28T00:43:43Z"
     },
     "37518922": {
       "version": 1,
@@ -264,11 +264,11 @@
       "last_edited_utc": "2009-07-10T08:49:07Z"
     },
     "37518923": {
-      "version": 4,
-      "signature": "6980922ab747ca1911daba24fa2bf157cd623fa3fb3b81c366da7e7704768a00",
+      "version": 3,
+      "signature": "995a83eb5c3d225d6fa5213b18adf9b67e82340c4fd5cb52553d5e5021a6a8bc",
       "name": "",
       "road_class": "footway",
-      "last_edited_utc": "2026-08-29T17:22:55Z"
+      "last_edited_utc": "2021-12-28T00:43:43Z"
     },
     "37518925": {
       "version": 10,
@@ -286,7 +286,7 @@
     },
     "37518928": {
       "version": 9,
-      "signature": "cd87cd92008266e126f6fb68bc9fe5dfc88379b2959de782fe2137195dce5ee7",
+      "signature": "91ff9f3788e646fcd0fa391752ea0cba3d281550a21d7cf985606778f64fe14b",
       "name": "",
       "road_class": "footway",
       "last_edited_utc": "2022-01-22T23:21:27Z"
@@ -313,11 +313,11 @@
       "last_edited_utc": "2022-01-18T11:31:03Z"
     },
     "40433801": {
-      "version": 21,
-      "signature": "2c49794fc3ec3e594d5846159b2d99cfbdec13d481569698e6cab2c4cd0588e5",
+      "version": 20,
+      "signature": "8db61991d4e0257c1ce2c089a0f8eb544b9319ff0e911ab71f9fee28599066c7",
       "name": "Liberation Avenue",
       "road_class": "secondary",
-      "last_edited_utc": "2026-11-11T12:11:02Z"
+      "last_edited_utc": "2024-05-27T14:28:23Z"
     },
     "40848372": {
       "version": 9,
@@ -615,7 +615,7 @@
     },
     "87385529": {
       "version": 12,
-      "signature": "5aaf9770749c3f6c027538477b949c8f031ffcc8a8bb22347a2eb81d8f426f17",
+      "signature": "628b2de89689f7e2c92bfbaeaecbca4c92762c55e35d1b2afd939e42fb99d3da",
       "name": "Curio Road",
       "road_class": "secondary",
       "last_edited_utc": "2022-01-18T01:13:36Z"
@@ -642,11 +642,11 @@
       "last_edited_utc": "2025-11-09T13:55:12Z"
     },
     "87399499": {
-      "version": 10,
-      "signature": "cacb5fbb9dba0f2597a25d87eb6641803ade1acefab5340540467287367fc464",
+      "version": 9,
+      "signature": "841443aefd8eac455fc95f342fe7a8790451d0f82729cccec717db621eafff55",
       "name": "Dans Gallas trail",
       "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:31:45Z"
+      "last_edited_utc": "2025-11-09T13:55:12Z"
     },
     "87405037": {
       "version": 1,
@@ -853,7 +853,7 @@
     },
     "101120301": {
       "version": 9,
-      "signature": "c07ef956db3980d9b1bce22e84a54a5f937c5f4e85ae6a766abc6b4687fdfff0",
+      "signature": "996ecfd961d620570fee3a300cdccc8890c78e663c6c072c31a197a1368f0ea7",
       "name": "Serret Road",
       "road_class": "residential",
       "last_edited_utc": "2024-10-03T19:45:49Z"
@@ -1517,11 +1517,11 @@
       "last_edited_utc": "2015-10-15T22:55:41Z"
     },
     "127951962": {
-      "version": 7,
-      "signature": "bfa8fd126a50a265e634138a62593fee85a4fdd282a500dd76f192be43ec6684",
+      "version": 4,
+      "signature": "2f2ab354845b6d5e329481bc6b40ca33f0424c251c498d26f403c489f962e035",
       "name": "",
       "road_class": "residential",
-      "last_edited_utc": "2026-08-05T20:02:12Z"
+      "last_edited_utc": "2024-11-16T18:10:32Z"
     },
     "128206754": {
       "version": 3,
@@ -2113,7 +2113,7 @@
     },
     "128814479": {
       "version": 3,
-      "signature": "8aec7d8dacc7ece405c9e4614e56f2adf9513e1cda6b11a330330f467ff4ba21",
+      "signature": "57350f92062e5a1f161c9e0f0c8e380a0149f0a5cb98d438af8b2ed795e1f2e4",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2019-05-07T19:05:33Z"
@@ -2127,7 +2127,7 @@
     },
     "128814481": {
       "version": 4,
-      "signature": "e6de9a82954711ab9f3f6975126589aecc8f7b2cfe25ba541baed215982f5978",
+      "signature": "fa8013b06b57183ccf351ca0bcc0c935316c1da629301e24f88eec528ebd3686",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2019-05-07T19:05:33Z"
@@ -2469,11 +2469,11 @@
       "last_edited_utc": "2025-12-26T15:29:25Z"
     },
     "144767449": {
-      "version": 4,
-      "signature": "4e28aaf1a4b26de219104fa2ea585f2039b92825b64973f05e174de41ae0be14",
+      "version": 3,
+      "signature": "8ccb04ba4277cde838be8baaa1d86bc4b1a9b13e62844089ba04680eedb1b68b",
       "name": "",
       "road_class": "residential",
-      "last_edited_utc": "2026-08-19T11:43:23Z"
+      "last_edited_utc": "2026-05-18T01:31:27Z"
     },
     "144767450": {
       "version": 8,
@@ -2778,7 +2778,7 @@
     },
     "147289847": {
       "version": 24,
-      "signature": "36df5018a497af8d959e86db303ebb6fcef6b1f097dcfdc2b90e672f5d9159e0",
+      "signature": "9bbcb992ec22ac2254b3d8504c180a89e257c15360b4566014c535923e32f094",
       "name": "Saint Louis Road",
       "road_class": "primary",
       "last_edited_utc": "2024-10-03T19:45:49Z"
@@ -2932,7 +2932,7 @@
     },
     "149721914": {
       "version": 10,
-      "signature": "1a088808c85b5298eecf93b51d4f09d166eee90b16d2502ad59dec1297c2cf2b",
+      "signature": "3327ada3c6f4ecdbe37002ba5b13f3ae09a4f7316d6c79c3bef0dee43402ab69",
       "name": "Palm Street",
       "road_class": "secondary",
       "last_edited_utc": "2021-11-18T04:22:38Z"
@@ -2988,7 +2988,7 @@
     },
     "175852544": {
       "version": 6,
-      "signature": "e500058402daefbbcf1f5007b857ea1fdc2e79561a91e9d64fc535134de73193",
+      "signature": "6b79feb28e89cd277eef89f4041dd2e840ec97adbad3c700df16831dd63e19ec",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2019-04-24T23:53:30Z"
@@ -3008,11 +3008,11 @@
       "last_edited_utc": "2024-05-26T21:28:47Z"
     },
     "175852561": {
-      "version": 15,
-      "signature": "d8529d24ca1ba23cdc3418ef84d02dbfdd521094687e5cfb729bf0ca821c0032",
+      "version": 14,
+      "signature": "6fe3a29c950e9a82655b5e566e42d5d85af22c54beb210fd1e2517218a479cd4",
       "name": "South Coast Road",
       "road_class": "primary",
-      "last_edited_utc": "2026-11-08T11:39:22Z"
+      "last_edited_utc": "2024-05-26T21:28:47Z"
     },
     "175853610": {
       "version": 13,
@@ -3036,11 +3036,11 @@
       "last_edited_utc": "2025-03-22T03:38:21Z"
     },
     "190239019": {
-      "version": 3,
-      "signature": "754adc07435c2f0473e06a33713b1be0ec2da583387df309ce92384f1d90f667",
+      "version": 2,
+      "signature": "34bf7b8d4ecff5b324e13a129597baefa9a55496ea4fd0c31fcd2cd4b10d22a4",
       "name": "",
       "road_class": "residential",
-      "last_edited_utc": "2026-10-17T14:15:05Z"
+      "last_edited_utc": "2019-04-29T23:53:06Z"
     },
     "190239020": {
       "version": 2,
@@ -3048,6 +3048,13 @@
       "name": "",
       "road_class": "service",
       "last_edited_utc": "2025-03-18T17:31:37Z"
+    },
+    "190239021": {
+      "version": 2,
+      "signature": "ba037e37c576bfd92ae46408e0756aef6ee7acb30ea6d5e3f9aaf1d432a82e56",
+      "name": "",
+      "road_class": "footway",
+      "last_edited_utc": "2025-12-11T05:08:05Z"
     },
     "190239022": {
       "version": 2,
@@ -3737,7 +3744,7 @@
     },
     "261826934": {
       "version": 2,
-      "signature": "dd20356d0d2d8deec2422584e7ede9600355e1b75bc4dec510ae3756a87a8b1f",
+      "signature": "a2c10ed9d1fce81546d195fbf95a3cf43cb3531f1d4929d50bffd172ffb5f853",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2019-04-26T17:16:04Z"
@@ -4191,15 +4198,15 @@
       "last_edited_utc": "2025-03-17T17:34:44Z"
     },
     "275618487": {
-      "version": 5,
-      "signature": "4be0e8e204477249f2473d63c1b5c4c273f1b2adffaba5116ff8229162a5e5c1",
+      "version": 4,
+      "signature": "6e4f5660095a31bc1d4f6364471586d1476e4d486babd64087553bcc33e44f70",
       "name": "",
       "road_class": "track",
-      "last_edited_utc": "2026-10-18T07:19:13Z"
+      "last_edited_utc": "2017-06-08T13:21:16Z"
     },
     "275619247": {
       "version": 3,
-      "signature": "594ec589f1c08053b27ac4f2231f73b201d3244736cb06aee98c512202203915",
+      "signature": "c04109217c3a3919db84fc62c9c13708efdb9faea533c80f7c6db097be66c7b6",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2019-05-17T16:45:58Z"
@@ -4212,18 +4219,18 @@
       "last_edited_utc": "2019-05-17T16:45:58Z"
     },
     "275619282": {
-      "version": 9,
-      "signature": "e08379e9cb8b947709f0e610d361841c17ac72c484efc30e7fbb92179a3dfce8",
+      "version": 8,
+      "signature": "afa3772f917c974938f07ce856fdb14c3a1369f5d1f974bc8d709003270d4d92",
       "name": "",
       "road_class": "residential",
-      "last_edited_utc": "2026-10-17T13:20:36Z"
+      "last_edited_utc": "2025-11-09T13:55:12Z"
     },
     "275619332": {
-      "version": 5,
-      "signature": "44cb73ed24c7411dcbd0cf04bdfacfa0ffcab9c7cfa33ea005761667be9fcb7f",
+      "version": 4,
+      "signature": "dca73803f50be8e046c322b7ef3c7d1dd1927f68bbba69fc9c3d84364a8a0e69",
       "name": "",
       "road_class": "track",
-      "last_edited_utc": "2026-10-17T13:20:36Z"
+      "last_edited_utc": "2025-11-09T13:55:12Z"
     },
     "275619371": {
       "version": 1,
@@ -4423,7 +4430,7 @@
     },
     "279502504": {
       "version": 5,
-      "signature": "959fae6c2fe8adebd68f163b7d2b2cf31c93f6880730f39312309d83a9a5ab7f",
+      "signature": "38b7894276502c7e4fc399025e3296f2c88f8a478f69395d7aebae4f9d942825",
       "name": "Bois de Rose Avenue",
       "road_class": "primary",
       "last_edited_utc": "2024-05-26T21:28:47Z"
@@ -4883,19 +4890,26 @@
       "road_class": "residential",
       "last_edited_utc": "2024-05-27T02:39:41Z"
     },
-    "299744951": {
-      "version": 3,
-      "signature": "97b1cfaaed79a1d2de54b141b9ae598b429124c3521c30fa89bcbd8f9a9cad62",
+    "299744949": {
+      "version": 2,
+      "signature": "1e566dfbca0d39e123017d1a1cf1485c53227b8ca4bdf686c89bab5470ead6db",
       "name": "",
       "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
+      "last_edited_utc": "2016-10-09T13:46:45Z"
+    },
+    "299744951": {
+      "version": 2,
+      "signature": "7c00fd4fe7997999f8e2162c62e03cf43a277849a8dc3a511ff28cb550bb066b",
+      "name": "",
+      "road_class": "path",
+      "last_edited_utc": "2016-10-09T13:46:45Z"
     },
     "299744952": {
-      "version": 2,
-      "signature": "7dee0c9c1836cfae884ab7e9834152e5094c373b5220fcb8846dfd58856f0d50",
+      "version": 1,
+      "signature": "a0f16733665a839a5b20e579f69d1c162c768e0d595247c401d32109018d68ab",
       "name": "",
       "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
+      "last_edited_utc": "2014-08-23T22:04:30Z"
     },
     "300813000": {
       "version": 2,
@@ -5108,11 +5122,11 @@
       "last_edited_utc": "2020-04-11T18:00:27Z"
     },
     "300815673": {
-      "version": 8,
-      "signature": "c6a97c7b8bc02e692e61f43582485cd42c0d2a57cd9e3cb3cc7cb395ea149d4b",
+      "version": 7,
+      "signature": "f6ceedb1629664969a9263e548003be85ef8ab1b164b0d93b94d75276f978407",
       "name": "",
       "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:31:45Z"
+      "last_edited_utc": "2026-03-05T15:28:48Z"
     },
     "300815674": {
       "version": 3,
@@ -5144,7 +5158,7 @@
     },
     "300815678": {
       "version": 4,
-      "signature": "00504f471194d382cbaa74fc9dd64ca0901e327fc9b22f5f07a8b441a67f51de",
+      "signature": "c7d7717d69b6285ea906e0e50178b5d603d22632cf8bbe84628daf95e0396795",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2021-11-04T23:18:34Z"
@@ -5165,7 +5179,7 @@
     },
     "300815681": {
       "version": 1,
-      "signature": "70209a6c6aa860c52619c9e59b23b191dcb5fd63fb095e83c6d762a8bbe246f1",
+      "signature": "3cdf23549c1453f6ec8ef007bfc39611c7baaa031d1fb74ce2b4934fd934d692",
       "name": "",
       "road_class": "track",
       "last_edited_utc": "2014-08-29T14:58:31Z"
@@ -5311,11 +5325,11 @@
       "last_edited_utc": "2019-04-12T00:05:09Z"
     },
     "304357310": {
-      "version": 4,
+      "version": 3,
       "signature": "4a04a88a7d26094d510d0d0bc08f9a8389efd4500b8a4aae09e971c6f16cf1b3",
       "name": "",
       "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:54:55Z"
+      "last_edited_utc": "2019-04-15T21:39:16Z"
     },
     "304554673": {
       "version": 8,
@@ -5493,22 +5507,22 @@
       "last_edited_utc": "2023-02-15T02:14:19Z"
     },
     "324211424": {
-      "version": 3,
-      "signature": "bfb4431944e64f3e3717bb5f33dc867e096b3aaa56f85e0b8fdff1e0529ee251",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:19:13Z"
-    },
-    "324211427": {
-      "version": 5,
-      "signature": "6d6f22bdb768a56adbc3d8173a0198ad8679b46077f8b5bb7c7458441c38c201",
+      "version": 2,
+      "signature": "063c796d6f1ee348ae24962da7bfbc5d5fb1b119a6a6ce55e3cde29947a37b3d",
       "name": "",
       "road_class": "track",
-      "last_edited_utc": "2026-10-18T07:19:13Z"
+      "last_edited_utc": "2018-06-15T11:48:11Z"
+    },
+    "324211427": {
+      "version": 4,
+      "signature": "e091e4c8851aaf47acbac1b5e4a100dfc9a68401f1b1294c1282d3bca2f2b5fc",
+      "name": "",
+      "road_class": "track",
+      "last_edited_utc": "2020-10-28T14:08:14Z"
     },
     "324213693": {
       "version": 1,
-      "signature": "e6f34bf1e59fbcee26e14fd22b6817e90833e1e8b014bdca6be39fb0eb197d72",
+      "signature": "7342d9caaa71c8673b0acbd0bc5762d02216e492c2a2d9418785678acddd2832",
       "name": "",
       "road_class": "steps",
       "last_edited_utc": "2015-01-25T11:56:31Z"
@@ -5941,11 +5955,11 @@
       "last_edited_utc": "2015-10-15T23:26:41Z"
     },
     "375469385": {
-      "version": 3,
-      "signature": "e8d7821c4c202e15e5661bfb789058c8a4bb1b00640609264c22a45d5af1d6ac",
+      "version": 2,
+      "signature": "311f692713d48743212eae380d0f6601139de2d8e70653630459e40924566c7c",
       "name": "",
       "road_class": "residential",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
+      "last_edited_utc": "2019-04-24T23:23:31Z"
     },
     "375469386": {
       "version": 1,
@@ -6025,11 +6039,11 @@
       "last_edited_utc": "2015-10-15T23:26:42Z"
     },
     "375469397": {
-      "version": 5,
-      "signature": "46fefcee3b981bc9f1453c449ed3176d5ffb91cb7228f61ba6ce20cb52e0c1ea",
+      "version": 4,
+      "signature": "3e6ca63c68a7b52f1a308df8e0b28bfb296c6f93dbc0ce1814ace12f12b0dddd",
       "name": "",
       "road_class": "residential",
-      "last_edited_utc": "2026-10-02T15:39:46Z"
+      "last_edited_utc": "2020-04-13T17:07:12Z"
     },
     "375469417": {
       "version": 3,
@@ -6383,7 +6397,7 @@
     },
     "375567779": {
       "version": 5,
-      "signature": "e0471fd7b3bae8f769b8608d2573cd8e40889c0903964eb405391c5c017aab09",
+      "signature": "698c176b771bdd9c1296eb29120938e6b07bf5e31737f13e6030160108f6c479",
       "name": "Zone 18 Road",
       "road_class": "residential",
       "last_edited_utc": "2024-05-26T21:28:47Z"
@@ -6782,7 +6796,7 @@
     },
     "378052512": {
       "version": 1,
-      "signature": "f256ec52bfd51ed62c06bf33942de5fb37702bbdafd1cc1699e8ddb065e3e086",
+      "signature": "9a08613a21447fcabe4b0facfc59ffb986a090402e024f78006b7dfcae6dfd45",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2015-11-02T22:32:11Z"
@@ -6817,7 +6831,7 @@
     },
     "378052517": {
       "version": 3,
-      "signature": "2636ea62c7d805a00129b2c2b1faecd2dccc57143a18038a57fed1a8c8ca1428",
+      "signature": "d7ddca6a8ddb3f0164136c03b6d85ec885608eeed0c20627386eedde5bb69029",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2021-11-04T23:18:34Z"
@@ -6872,11 +6886,11 @@
       "last_edited_utc": "2024-05-26T21:28:47Z"
     },
     "378052530": {
-      "version": 11,
-      "signature": "0265efd9b44d25ec69d5db991fb5285308aeea75e05fa6077486ec1bed55fca6",
+      "version": 10,
+      "signature": "3921460da72fc737d70f2d6eb994fec41103b152fb6890fae95462264f5f0cab",
       "name": "Port Launay Road",
       "road_class": "primary",
-      "last_edited_utc": "2026-10-17T13:32:40Z"
+      "last_edited_utc": "2025-03-20T07:29:52Z"
     },
     "378052535": {
       "version": 1,
@@ -6985,7 +6999,7 @@
     },
     "378058747": {
       "version": 5,
-      "signature": "c5ffa3a5bc8754e865f5b43f8b37950ad97947837edd21b3b829b2091a297609",
+      "signature": "d953c792e9d85cf59ce76dbe5871972e0995d418b998b5d84c4a6d4b30d3c602",
       "name": "Dame Le Roi Road",
       "road_class": "residential",
       "last_edited_utc": "2024-05-26T21:28:47Z"
@@ -7131,11 +7145,11 @@
       "last_edited_utc": "2016-07-14T12:16:54Z"
     },
     "430981361": {
-      "version": 3,
-      "signature": "cd789f41b895a3e9a3b55186411eef593705de3ad93c6aa7e5326f0faf9ff592",
+      "version": 2,
+      "signature": "dea9c8b545015a5b2a0a06f59d73ff0d1d7ce4b31da495397d87cde283730d34",
       "name": "",
       "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:19:13Z"
+      "last_edited_utc": "2017-06-08T13:21:16Z"
     },
     "431888732": {
       "version": 1,
@@ -7355,11 +7369,11 @@
       "last_edited_utc": "2022-03-22T07:59:54Z"
     },
     "446673345": {
-      "version": 2,
-      "signature": "dff83918be36c294d7d027fb3d0d0b702df047ddede3b03897684dce20bd93de",
+      "version": 1,
+      "signature": "67e8c4c1ddf24dfe9bd023696cd9ce6651d93a3b855b9f8ceb809047ac851193",
       "name": "",
       "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
+      "last_edited_utc": "2016-10-09T13:46:44Z"
     },
     "446673347": {
       "version": 2,
@@ -7369,11 +7383,11 @@
       "last_edited_utc": "2017-10-12T06:28:11Z"
     },
     "446673349": {
-      "version": 2,
-      "signature": "3e2847726463724840c20e2057a2a93062d807b76e4a643a7546636cc643d49c",
+      "version": 1,
+      "signature": "be804adf4d3366619c1ff71f3ed09f789c4bc9fcb5a46c272460842ef2d723f1",
       "name": "",
       "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
+      "last_edited_utc": "2016-10-09T13:46:44Z"
     },
     "446673351": {
       "version": 1,
@@ -7803,11 +7817,11 @@
       "last_edited_utc": "2022-12-02T18:24:26Z"
     },
     "499074301": {
-      "version": 4,
-      "signature": "55ccfe86b109789f78027c119862db40d13bd8888a6c1390351f6d0abbe37b95",
+      "version": 3,
+      "signature": "3dbd2823fcbf27148462d58eb9b5fb43194e63cc13553816b6d5e085de12bf49",
       "name": "",
       "road_class": "track",
-      "last_edited_utc": "2026-10-18T07:19:13Z"
+      "last_edited_utc": "2024-12-02T13:02:51Z"
     },
     "506436082": {
       "version": 1,
@@ -7909,7 +7923,7 @@
     },
     "529548171": {
       "version": 1,
-      "signature": "dfcade17bf29059321e49f328d8c7b342ded9e3b6d5d5e56cb2ca69dd8e6a0fe",
+      "signature": "3e08e5c7b6d2dd698857a4bf5e41a0d85919480dc3b21b8522153438421eb392",
       "name": "",
       "road_class": "service",
       "last_edited_utc": "2017-10-02T20:11:42Z"
@@ -8070,7 +8084,7 @@
     },
     "574909930": {
       "version": 6,
-      "signature": "e9bbd4e902345d3ecaa41936a5777c2cc8888f5cbd8e85563a960d5594cb4df1",
+      "signature": "8bc1f85a3ff4eb3634918d8b84bcc5f3fbc43abda93d8d7c334cc950d33a2c3c",
       "name": "Port Launay Road",
       "road_class": "primary",
       "last_edited_utc": "2025-07-28T17:08:09Z"
@@ -8609,7 +8623,7 @@
     },
     "683257772": {
       "version": 1,
-      "signature": "8954b56d3c23bd422864881dce865dc3c3437107b5b423995d46207a69437201",
+      "signature": "61dd0767f81e151548196580a1a659d9be4982bef7d57d974d9f58ae895c669b",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2019-04-12T00:05:06Z"
@@ -9218,7 +9232,7 @@
     },
     "684263800": {
       "version": 4,
-      "signature": "e500cbe2c059ade28618a8fa0df199041d2b2408c5eef42c3ab515409e902b0b",
+      "signature": "3542afdf3d6ca3232731b4984d03e4233ea4f69b67b8763e5b17bd7e1199e0a9",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2022-01-18T01:13:36Z"
@@ -10253,11 +10267,11 @@
       "last_edited_utc": "2019-04-26T17:16:02Z"
     },
     "686156602": {
-      "version": 2,
-      "signature": "ca51482ff516752d2cf5f46c550b0c6d72394dd63e633984b57fa279787f2086",
+      "version": 1,
+      "signature": "a6b5bf47dac5b134abd951a13923b294fed96bcebce68eaa3dbd6a8b82b917e2",
       "name": "",
       "road_class": "residential",
-      "last_edited_utc": "2026-10-05T12:39:59Z"
+      "last_edited_utc": "2019-04-26T17:16:02Z"
     },
     "686156603": {
       "version": 1,
@@ -10750,11 +10764,11 @@
       "last_edited_utc": "2019-04-29T23:53:05Z"
     },
     "686745046": {
-      "version": 2,
-      "signature": "791ffba4e26a681bc8b3fde71fd732fbed242bdb14f65602118a5c2af1204d16",
+      "version": 1,
+      "signature": "c87a6e07c045b652cc97d14b22c4bdaec5f8b79a65a713d25fbfc223e3237ada",
       "name": "",
       "road_class": "residential",
-      "last_edited_utc": "2026-10-17T14:15:05Z"
+      "last_edited_utc": "2019-04-29T23:53:05Z"
     },
     "686745047": {
       "version": 1,
@@ -11681,11 +11695,11 @@
       "last_edited_utc": "2019-05-08T21:09:11Z"
     },
     "688746214": {
-      "version": 3,
-      "signature": "94e6eeee68ebb5c760732282e9094a9020ed1e9860eb9c2d3595248e3caff03a",
+      "version": 2,
+      "signature": "c919c3dd66eecdf214b285684a4b358d6c52a85134db0c94445e83c80ba18677",
       "name": "",
-      "road_class": "track",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
+      "road_class": "residential",
+      "last_edited_utc": "2021-05-09T17:35:07Z"
     },
     "688746215": {
       "version": 1,
@@ -12087,11 +12101,11 @@
       "last_edited_utc": "2019-10-09T22:00:50Z"
     },
     "733107482": {
-      "version": 3,
-      "signature": "f4741b13c93e0e81853f1da445c2607b6df60aeb50795345ae045a8a3864ac08",
+      "version": 2,
+      "signature": "52684d909b1126cc2cedf224e816d14a60df299752518487ca3756034812d2f1",
       "name": "",
       "road_class": "service",
-      "last_edited_utc": "2026-10-02T18:30:02Z"
+      "last_edited_utc": "2022-01-02T00:14:44Z"
     },
     "733109192": {
       "version": 2,
@@ -12270,7 +12284,7 @@
     },
     "734880535": {
       "version": 1,
-      "signature": "a640e83701c687c12c2a29af8ca87546cc611fc25baeb1b7dd9a61ad0356e31d",
+      "signature": "4884900e3c89c1d5d8a3a16ed82fb42ecaf7b488f4cb82ef8942e023a6f3c449",
       "name": "",
       "road_class": "service",
       "last_edited_utc": "2019-10-15T16:21:41Z"
@@ -12312,17 +12326,24 @@
     },
     "734886871": {
       "version": 1,
-      "signature": "15c907040353c6345bc722fa9e9769014c99181f55f2cdd11bf10d300ae486e8",
+      "signature": "eaa7639bea63da57c2840ecd36b4fe68d875c833f7850b7e721141dba570a9b3",
+      "name": "",
+      "road_class": "service",
+      "last_edited_utc": "2019-10-15T16:40:23Z"
+    },
+    "734886872": {
+      "version": 1,
+      "signature": "1936c71400b86890bed5ca74531ac45b3700877ec5773e4b9ed9f1e1a66d6250",
       "name": "",
       "road_class": "service",
       "last_edited_utc": "2019-10-15T16:40:23Z"
     },
     "734886873": {
-      "version": 2,
-      "signature": "e57bc993a9708c2da78691b024d243a1d20683f5ff713fd8620bed73981401bd",
+      "version": 1,
+      "signature": "f5a8bd7d99b0064208dcdd90656b8b6999282d7f3d12cc418bb017428ee5c790",
       "name": "",
       "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:54:55Z"
+      "last_edited_utc": "2019-10-15T16:40:23Z"
     },
     "734886874": {
       "version": 1,
@@ -12535,11 +12556,11 @@
       "last_edited_utc": "2019-10-15T16:58:45Z"
     },
     "734897787": {
-      "version": 2,
-      "signature": "32ccfaffc4262dd7279f1cf69d6e5d673213582aa987bc899283c94a9504019b",
+      "version": 1,
+      "signature": "5453a7a09c68d6d1758fa0500c79c0429cea289099c3c640d62ef92d6b56be6f",
       "name": "",
       "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:32:02Z"
+      "last_edited_utc": "2019-10-15T17:09:35Z"
     },
     "734897788": {
       "version": 1,
@@ -12557,17 +12578,17 @@
     },
     "734899259": {
       "version": 1,
-      "signature": "aba1d1d830ec6d820d3d04b72b678d96a141362bc7d37b311494ee6527ad8015",
+      "signature": "41857699f250114233c7565ae531b7a9f0fa63b62d0bb1fa5588ac35ad87a1bc",
       "name": "",
       "road_class": "service",
       "last_edited_utc": "2019-10-15T17:16:44Z"
     },
     "734899260": {
-      "version": 3,
-      "signature": "87a331f888f8a651be06cda321510298d45c36aa98e53a3c284aa2d9f79381e7",
+      "version": 2,
+      "signature": "af7b9fc522bf7c6b5517fa1854989bf1a90c3399a79cf95b258cbd134a9a5df3",
       "name": "",
       "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:43:31Z"
+      "last_edited_utc": "2020-04-13T17:07:12Z"
     },
     "734901064": {
       "version": 1,
@@ -13159,14 +13180,14 @@
     },
     "788173888": {
       "version": 1,
-      "signature": "a6959ee1d619f379734f50761b6b370b6804af2898529e9cb0805446ca8da5e9",
+      "signature": "a3f4177ea7be57744833dadc91060bb5bd691d8545e710160aa1b9bda8d97c5f",
       "name": "Intendance Road",
       "road_class": "tertiary",
       "last_edited_utc": "2020-04-05T13:30:50Z"
     },
     "788173889": {
       "version": 2,
-      "signature": "45bf07ea66f48a72c2d572cca5e1a960766fd8c75b8de9b09187ce9b5a04880d",
+      "signature": "8083b4e3c176e269ee6181b1c33f61f20d5d7cb208fe38d083e21036ba38f6fc",
       "name": "Intendance Road",
       "road_class": "tertiary",
       "last_edited_utc": "2020-04-06T19:25:05Z"
@@ -13411,7 +13432,7 @@
     },
     "788279888": {
       "version": 2,
-      "signature": "13c615bb0a7dc8311172969861c275b59696ea35cde1a2242f4fad16a920faab",
+      "signature": "d39f4a41c42f113d3a2c805e71375ea6fac8fde18d422da7d955d6a92c518d19",
       "name": "Curio Road",
       "road_class": "secondary",
       "last_edited_utc": "2020-04-10T18:02:05Z"
@@ -13642,14 +13663,14 @@
     },
     "790042212": {
       "version": 1,
-      "signature": "baf4401c5a9ba936875f3277e3a53e62fb2b19bf4dc196d019ca71459f1a84cd",
+      "signature": "2b40564f603ce1606cf7260ea86add5bcee3a44e407ba6bc9a061cc64e177c86",
       "name": "Intendance Road",
       "road_class": "tertiary",
       "last_edited_utc": "2020-04-09T18:22:41Z"
     },
     "790513866": {
       "version": 3,
-      "signature": "1c750d23fba85ec77daeaba01c6e569bc42924e930885ed67ed590cd55667fed",
+      "signature": "17d40daecca78ed7e8747bd0a39320bc0c3c76eae8a4f44c109595ff08c311b2",
       "name": "Curio Road",
       "road_class": "secondary",
       "last_edited_utc": "2022-01-18T01:13:36Z"
@@ -13914,11 +13935,11 @@
       "last_edited_utc": "2020-04-11T18:00:27Z"
     },
     "790818210": {
-      "version": 6,
-      "signature": "0a3cb1fbe05e21e580b3342d3bb32e43479019929341c4114ae6eda761560bfe",
+      "version": 5,
+      "signature": "910999175af4d85902692b01e297eb22db0cb33c797a92ab1f886ef874da2859",
       "name": "North Coast Road",
       "road_class": "primary",
-      "last_edited_utc": "2026-10-02T18:30:24Z"
+      "last_edited_utc": "2023-06-27T00:09:32Z"
     },
     "790818211": {
       "version": 8,
@@ -14824,11 +14845,11 @@
       "last_edited_utc": "2024-11-02T16:27:34Z"
     },
     "941060977": {
-      "version": 2,
-      "signature": "b4ac6cc5d3bedadc7f3e50a3544c9bc62a8f5153e0121b1372cc0213785cfa73",
+      "version": 1,
+      "signature": "15a6b272b03c6f162ed447792ecb5f2ad82a4b58c3984628825f08ac70add772",
       "name": "",
       "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
+      "last_edited_utc": "2021-05-09T17:35:07Z"
     },
     "941060978": {
       "version": 1,
@@ -14958,7 +14979,7 @@
     },
     "947166590": {
       "version": 1,
-      "signature": "33f52c602548b14ea31c866f4c20616f82dfaba6fafc4f67799194badd1126b4",
+      "signature": "f70569df04952c9e835ad5aafce29e32f4bad2d8da28b930252685e06be8c6cd",
       "name": "",
       "road_class": "footway",
       "last_edited_utc": "2021-05-26T08:23:40Z"
@@ -15797,11 +15818,11 @@
       "last_edited_utc": "2025-03-22T16:56:16Z"
     },
     "997166975": {
-      "version": 6,
-      "signature": "0d696db3d98c8254a622cc7a66889def41763f13d57cd1eca63674772110b851",
+      "version": 4,
+      "signature": "3f404ca1043d196d76d1cfa92252542c9f7da06bcd313947cb18dfe9112afe4e",
       "name": "Providence Highway",
       "road_class": "primary",
-      "last_edited_utc": "2026-10-06T15:22:29Z"
+      "last_edited_utc": "2025-03-22T16:55:53Z"
     },
     "997166976": {
       "version": 4,
@@ -16085,7 +16106,7 @@
     },
     "999288721": {
       "version": 1,
-      "signature": "63050dacc176b6a320e14db1c64e26a38edb8d35bcded2771578340a7ffe933a",
+      "signature": "97fe945cda1a4d1f44cafc1227124151cc749356176655c2412d4c10a46e26d8",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2021-11-04T23:18:34Z"
@@ -16204,24 +16225,31 @@
     },
     "1000359824": {
       "version": 3,
-      "signature": "e62d117c460b7ed3e18371a9589c45e2b505b20e6359596cd422b25b11b390c9",
+      "signature": "3d2f44b411e8c6e187f6c9e2c101d0c05c40eb1647dcfce416e7a144e58d26d6",
       "name": "Mangrove Trail",
       "road_class": "path",
       "last_edited_utc": "2022-03-22T07:54:41Z"
     },
     "1003153607": {
-      "version": 4,
-      "signature": "b546c748b6b9280e3ad0f485bae3146056764415367bbc59c6046a0961d8508d",
+      "version": 3,
+      "signature": "4dc5db19301ccc9b58c3543eaa2111ade604895528b709963d93f5cdcf88ab31",
       "name": "Le Niol Road",
       "road_class": "residential",
-      "last_edited_utc": "2026-10-18T07:31:45Z"
+      "last_edited_utc": "2024-05-27T03:02:29Z"
+    },
+    "1003153608": {
+      "version": 3,
+      "signature": "df22dea0d4309a8dc3cd59f0acaf91ef3c29c29f729b941516b221191c72c8bc",
+      "name": "Le Niol Road",
+      "road_class": "residential",
+      "last_edited_utc": "2024-05-27T03:02:29Z"
     },
     "1003153609": {
-      "version": 4,
-      "signature": "6f0247e1f718db31acda3a9cd7e17a783afa3d945b768f8303c85c8b7b67e679",
+      "version": 3,
+      "signature": "c01e8c208f231783481cf5cf477ba2762b3df65b9c018b4f22a517200063e98f",
       "name": "Le Niol Road",
       "road_class": "residential",
-      "last_edited_utc": "2026-10-18T07:31:45Z"
+      "last_edited_utc": "2024-05-27T03:02:29Z"
     },
     "1004454607": {
       "version": 1,
@@ -16273,11 +16301,11 @@
       "last_edited_utc": "2021-11-19T18:37:50Z"
     },
     "1004454628": {
-      "version": 5,
-      "signature": "1891f062206f1848cdc52420bbf77c546d384faa5bb7935a7b420510fa2e5d17",
+      "version": 4,
+      "signature": "f4ed8ec37fc2cbcf4f64c873677f97cfb5dce5f531c1fd4caea290efc3012621",
       "name": "North Coast Road",
       "road_class": "primary",
-      "last_edited_utc": "2026-10-02T18:29:55Z"
+      "last_edited_utc": "2023-06-27T00:09:32Z"
     },
     "1004454629": {
       "version": 2,
@@ -16749,32 +16777,32 @@
       "last_edited_utc": "2022-01-02T00:14:44Z"
     },
     "1017469190": {
-      "version": 2,
-      "signature": "e865ebaa041d21bfc1f1d815f5fd8586c00d723e9652cdf8cfab3d15dcd82b53",
+      "version": 1,
+      "signature": "3c58bc357bbbb53cd5c11e024ac7dc852a9634d3e35b85b47a4c853a312a8b29",
       "name": "",
       "road_class": "footway",
-      "last_edited_utc": "2026-09-27T06:29:13Z"
+      "last_edited_utc": "2022-01-02T00:14:44Z"
     },
     "1017469213": {
-      "version": 2,
-      "signature": "e327a06a8d828380eecfbecf39eaa7f8a71f870ce78ed5576303c10c38a34c46",
+      "version": 1,
+      "signature": "47fdff7eb26533c4c7c58d92eb2f42310e1597fdeba6b9b1e68e35f8cd9235c0",
       "name": "",
       "road_class": "path",
-      "last_edited_utc": "2026-10-02T18:29:46Z"
+      "last_edited_utc": "2022-01-02T00:14:44Z"
     },
     "1017469214": {
-      "version": 2,
-      "signature": "19fac650c6405a56d3c1336d62d513b5df2e86adb9e8ca3fb1719c8c7104d849",
+      "version": 1,
+      "signature": "16348280d13f44ba527a237998956e367c0f537db6749b604e7c15272d92ca1f",
       "name": "",
       "road_class": "footway",
-      "last_edited_utc": "2026-09-27T06:29:19Z"
+      "last_edited_utc": "2022-01-02T00:14:44Z"
     },
     "1017469215": {
-      "version": 2,
-      "signature": "24fed1ebaff07414e076163b5a46a577e2767288cb708d7fed51741e72328595",
+      "version": 1,
+      "signature": "8a839b9ada410c51dfa8cc3a6434737a8668efb51027137951eafab4ac79c401",
       "name": "",
       "road_class": "service",
-      "last_edited_utc": "2026-10-02T18:30:06Z"
+      "last_edited_utc": "2022-01-02T00:14:44Z"
     },
     "1017469219": {
       "version": 1,
@@ -16861,11 +16889,11 @@
       "last_edited_utc": "2022-01-05T00:06:58Z"
     },
     "1018686539": {
-      "version": 2,
-      "signature": "f44637e647c651b85273eab828bba8aff5b2501a63d13a1b012eafef32005f80",
+      "version": 1,
+      "signature": "fabc9580c6af2075e0505b00bd06e972c84d5985662e1f34d25b57b570c66f92",
       "name": "",
       "road_class": "footway",
-      "last_edited_utc": "2026-08-29T17:21:11Z"
+      "last_edited_utc": "2022-01-06T02:32:52Z"
     },
     "1018686545": {
       "version": 1,
@@ -17666,11 +17694,11 @@
       "last_edited_utc": "2022-08-02T12:00:10Z"
     },
     "1083193321": {
-      "version": 3,
-      "signature": "7386d5649de005da7668502eba9cd22b6b949e17dbb9a039adab2d53338025c5",
+      "version": 2,
+      "signature": "dbec002a66b7ec1a766ea7e90fb769e6869d24018048f4a6a241e09ee27b8cfb",
       "name": "North Coast Road",
       "road_class": "primary",
-      "last_edited_utc": "2026-10-02T18:30:14Z"
+      "last_edited_utc": "2023-06-27T00:09:32Z"
     },
     "1083193322": {
       "version": 2,
@@ -17940,7 +17968,7 @@
     },
     "1178141395": {
       "version": 1,
-      "signature": "10840e01eeca66a8b9f928da929e81fca1aa0be63011d05957ba60fdfb77e460",
+      "signature": "5d796c44aa505eaf35284a082f65f10edf6f24c36930c56bd56fce1916351c4a",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2023-06-01T16:31:52Z"
@@ -18009,11 +18037,11 @@
       "last_edited_utc": "2023-06-27T00:09:32Z"
     },
     "1188136789": {
-      "version": 5,
-      "signature": "d689dc6bf667c26f2b05c05154a7ccc8a6c86a2d238bcefa6300eed9dcde7261",
+      "version": 3,
+      "signature": "a3e813bb45cf85d5ab0628f80bb22db23fa714909fa91b04216be42abe161d60",
       "name": "South Coast Road",
       "road_class": "primary",
-      "last_edited_utc": "2026-11-08T11:39:22Z"
+      "last_edited_utc": "2024-05-26T21:28:47Z"
     },
     "1188147628": {
       "version": 1,
@@ -18191,11 +18219,11 @@
       "last_edited_utc": "2024-01-30T22:42:34Z"
     },
     "1247308356": {
-      "version": 4,
-      "signature": "f3dc6897fee9ec1241207255c48cc2a3a0a56a183c83dd0c961b71529d6dade6",
+      "version": 3,
+      "signature": "8cd439db3904d6611c3f5bd0ab06c9c9f4780653d367c568ce72df7132cbde63",
       "name": "",
       "road_class": "footway",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
+      "last_edited_utc": "2024-11-16T18:10:32Z"
     },
     "1251229789": {
       "version": 1,
@@ -18241,7 +18269,7 @@
     },
     "1275031686": {
       "version": 1,
-      "signature": "e6e13ce2c99c5f7d6c407700cc0b322a4845c51deae226b6dc06de6365801923",
+      "signature": "784e72df61021f8c1dd77dcb20528bdddd65b3c3a41fb3595065248843a1d206",
       "name": "",
       "road_class": "footway",
       "last_edited_utc": "2024-04-22T19:07:44Z"
@@ -18975,11 +19003,11 @@
       "last_edited_utc": "2024-12-02T13:08:15Z"
     },
     "1334558106": {
-      "version": 2,
-      "signature": "99e443976c18d7722cdcaefdd2899dddd22df056c6e3005d8319579d9bcdf4d0",
+      "version": 1,
+      "signature": "490d7abdd8e6fe10594c4163c118a72d0c1994f50a9d6b6ab99bd2ea96b8a8ba",
       "name": "",
       "road_class": "service",
-      "last_edited_utc": "2026-08-05T20:02:32Z"
+      "last_edited_utc": "2024-11-16T18:10:32Z"
     },
     "1339466558": {
       "version": 1,
@@ -19207,7 +19235,7 @@
     },
     "1448613187": {
       "version": 1,
-      "signature": "fd1442c71191f86b484d9d2cea3ea65d887a747f9002286d12ce41cd061858f0",
+      "signature": "acfc875314d194b76c0ec4e19bc5ec473410dab8ffe6705828ef2f998d96b337",
       "name": "",
       "road_class": "path",
       "last_edited_utc": "2025-11-09T13:55:12Z"
@@ -19262,11 +19290,11 @@
       "last_edited_utc": "2025-12-10T19:00:04Z"
     },
     "1457667444": {
-      "version": 2,
-      "signature": "6f61cc24a0f1779de71d6fea88bf354d58b5c88df089b3c9f31c6b93b3970c3a",
+      "version": 1,
+      "signature": "e506f2d9cbdcb51cd5854c580a98a37b8418a709cf1d665d5ceee1a79ac69a7f",
       "name": "",
       "road_class": "path",
-      "last_edited_utc": "2026-10-17T14:15:05Z"
+      "last_edited_utc": "2025-12-11T05:08:05Z"
     },
     "1460697616": {
       "version": 1,
@@ -19284,7 +19312,7 @@
     },
     "1460791533": {
       "version": 1,
-      "signature": "5a6296d74789dff72f98b6f109f525f3b1e29ffc9928519cfe717688ddf8b184",
+      "signature": "a82960baf090d24f1eb13a64a2eb0ac61f985a507c78cc6bbe425b13fe0611d5",
       "name": "",
       "road_class": "residential",
       "last_edited_utc": "2025-12-23T16:13:05Z"
@@ -19305,7 +19333,7 @@
     },
     "1485728340": {
       "version": 1,
-      "signature": "286a7984e22bb8d05b915162e4c2ce6b5698c19173df5c7422d566cd0f75debf",
+      "signature": "830c9947864783491d876e8730b062b63995e6f3e5022d4becfcf4275453ecaf",
       "name": "",
       "road_class": "track",
       "last_edited_utc": "2026-03-05T15:28:48Z"
@@ -19514,11 +19542,11 @@
       "last_edited_utc": "2026-06-30T08:02:06Z"
     },
     "1533844156": {
-      "version": 2,
-      "signature": "19e5ea6715d4b63def4b035513f8f0e452c666d5c005a444b981b2e02c9613e2",
+      "version": 1,
+      "signature": "134e3d23f64ba8e78f0de537143c16215dbe6f607a3c577a4c3904206a87b0df",
       "name": "",
       "road_class": "service",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
+      "last_edited_utc": "2026-06-30T08:02:06Z"
     },
     "1533844157": {
       "version": 1,
@@ -19528,11 +19556,11 @@
       "last_edited_utc": "2026-06-30T08:02:06Z"
     },
     "1533844158": {
-      "version": 2,
-      "signature": "8442fab2dbd17d92b500f98a5f9917a1b7706dcd25dfb1be80620fe6d21c39aa",
+      "version": 1,
+      "signature": "fadd29f027a1bbddf2790b820c320db08c4a0d4320da978f5068cd79075dbfda",
       "name": "",
       "road_class": "service",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
+      "last_edited_utc": "2026-06-30T08:02:06Z"
     },
     "1534462984": {
       "version": 1,
@@ -19568,426 +19596,6 @@
       "name": "",
       "road_class": "service",
       "last_edited_utc": "2026-07-09T08:17:33Z"
-    },
-    "1550274993": {
-      "version": 1,
-      "signature": "5957cdbae40c647e725d1a74b5fb521b9b81e6dedbd3bba2eae7027e7c1177f6",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-08-17T05:12:30Z"
-    },
-    "1550274994": {
-      "version": 1,
-      "signature": "d56575e000d4d4c347b423da9fa087165208d517e7a8b4c448bc868aee4d1aa9",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-08-17T05:12:30Z"
-    },
-    "1550274995": {
-      "version": 1,
-      "signature": "7d8aaeb8fba343900d36b2a6ad65b72b9a3f19b21fde176106c9d0d8c9d7e014",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-08-17T05:12:30Z"
-    },
-    "1556717109": {
-      "version": 1,
-      "signature": "5e565a6ca767b02d780730ef4f84086eff743a035a308bbfe4f33e888189d259",
-      "name": "upper cascade",
-      "road_class": "unclassified",
-      "last_edited_utc": "2026-09-07T07:57:57Z"
-    },
-    "1564488202": {
-      "version": 1,
-      "signature": "bbb8c357b9a2db11f66aeee9adb22ee7a34a9663e8601bdabfb00f397bcc996b",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-10-02T15:39:46Z"
-    },
-    "1564488203": {
-      "version": 1,
-      "signature": "d94125d9be23764436d1c04f58d8e611cfeb19408f1af83957840cc7ecadc121",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-10-02T15:39:46Z"
-    },
-    "1564488204": {
-      "version": 1,
-      "signature": "0c4451845daa7bae897b68bcb5fe7d1b88e299ed8282e7b0d594d6555b19fdbf",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-10-02T15:39:46Z"
-    },
-    "1564488205": {
-      "version": 1,
-      "signature": "5613a4c0aa660ee71a4a42706939d5595ba66eb7dbe38f852f62bd19d795c2fe",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-10-02T15:39:46Z"
-    },
-    "1564488206": {
-      "version": 1,
-      "signature": "44a2e4ff4f8bb85fc40798e7d1bf7f231e86d1314fa7912d2bf6ec7930a46baa",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-10-02T15:39:46Z"
-    },
-    "1565178185": {
-      "version": 1,
-      "signature": "12c10d797a8d40c5816c963b47fe2085e2380761cf8f4a1a00cdcc0a5accbe24",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:32:00Z"
-    },
-    "1565178321": {
-      "version": 1,
-      "signature": "806fc867dc410a8f044cbfe898e4669c1fd65879fd4b812fdcf58a6f90d0b0bb",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-10-05T12:33:14Z"
-    },
-    "1565178833": {
-      "version": 1,
-      "signature": "a862e263e090ca54c28d519ad676bff0153173b84b5c7fa726e9d9ffff01aac6",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:35:18Z"
-    },
-    "1565178834": {
-      "version": 1,
-      "signature": "a1fdd1eb5a526727ea1545bd79738de37ddd04fbdc8df12dd062101945377ff8",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:35:18Z"
-    },
-    "1565179121": {
-      "version": 1,
-      "signature": "f901b9bb8a0d1018771bd0b00d8f57b95bef44c0d4921b4a771fe7354b0c9e79",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:37:39Z"
-    },
-    "1565179974": {
-      "version": 1,
-      "signature": "f5e9a7fd7af160683e36793cec03d4f6a9ea0a0ce43745446cc5c7bb17a64fb6",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:39:43Z"
-    },
-    "1565179975": {
-      "version": 2,
-      "signature": "e44cda49955ffe2fb5be2a20f1bc9a82044df99f705955f6d3df00eae78f5f85",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-08T09:54:59Z"
-    },
-    "1565179996": {
-      "version": 1,
-      "signature": "2c01c9cbb94eee5aac632c5ff1af71c66d63028d7b5a59f176637bb4c05675b1",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-10-05T12:39:59Z"
-    },
-    "1565180012": {
-      "version": 1,
-      "signature": "768895fcb32cc8d98042c336e834aa32522cf654b3b0cddc4289b02a260687e9",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:40:03Z"
-    },
-    "1565182840": {
-      "version": 1,
-      "signature": "9363a0b143998d5b24d24abb58d8abf7ea926751fd8caa19252a9bbfef4de2a6",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:54:55Z"
-    },
-    "1565182841": {
-      "version": 1,
-      "signature": "7355d9e029c6448f9307a08000a0d44a1455864224a58dd4ca33d7fdf8aceaed",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:54:55Z"
-    },
-    "1565182842": {
-      "version": 1,
-      "signature": "d379148fa2876be66375aa0710152d249ad27a79344e7376755ab4e7a031c72b",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:54:55Z"
-    },
-    "1565182843": {
-      "version": 1,
-      "signature": "1ef776116fba0fd5e85a2d2ad60db89343639f3355d76a5ed9fc6860ce89c696",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:54:55Z"
-    },
-    "1565182844": {
-      "version": 1,
-      "signature": "8e129acd80b61c27587dc5da037da8464c52e98e1f0f107247df7af26ffe50ef",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-05T12:54:55Z"
-    },
-    "1569114042": {
-      "version": 1,
-      "signature": "cbd5a1d5dcc8727e28d5308b868c585b8532b2de103e2eec68e13296b6ca9d05",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-10-17T13:20:36Z"
-    },
-    "1569114043": {
-      "version": 1,
-      "signature": "2667ca2b9db58cb6c8d262c8ac37d714e48806729583931d249eaee44cf64588",
-      "name": "",
-      "road_class": "track",
-      "last_edited_utc": "2026-10-17T13:20:36Z"
-    },
-    "1569114044": {
-      "version": 1,
-      "signature": "dd42aceaba1108ca578c315990599e8bd42896fb04548ed4b691c342f77fdbd2",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-17T13:20:36Z"
-    },
-    "1569114045": {
-      "version": 1,
-      "signature": "a9950d4159437855311ae484252e812628febe2f70b3e626193415ea9a35cf80",
-      "name": "",
-      "road_class": "track",
-      "last_edited_utc": "2026-10-17T13:20:36Z"
-    },
-    "1569114046": {
-      "version": 1,
-      "signature": "197aa0cdb8e9361891f86b867809d547f48557d7e24a241b4154b5e181c6b863",
-      "name": "",
-      "road_class": "track",
-      "last_edited_utc": "2026-10-17T13:20:36Z"
-    },
-    "1569116689": {
-      "version": 1,
-      "signature": "3030d9d29a458a54b1eaaaed73f6637bdede280781d83000fa3de4761f7bff7d",
-      "name": "",
-      "road_class": "unclassified",
-      "last_edited_utc": "2026-10-17T13:32:40Z"
-    },
-    "1569119757": {
-      "version": 1,
-      "signature": "5817fd742caca6619ac7b590b38985cd5e2ad137c7ed0aa51b74eb9e4367e431",
-      "name": "",
-      "road_class": "unclassified",
-      "last_edited_utc": "2026-10-17T13:46:23Z"
-    },
-    "1569119759": {
-      "version": 1,
-      "signature": "9fb3d0d7604bc4b741eba1ad091659769ff986bab8cd507252c6c68fee6aad5f",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-17T13:46:23Z"
-    },
-    "1569119760": {
-      "version": 1,
-      "signature": "c6b48c15ba70bd707e582d305daae604a4f6a7c7bba2026aba18d23a676b6614",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-17T13:46:23Z"
-    },
-    "1569119761": {
-      "version": 1,
-      "signature": "4026547599b49838cf9bfedaa08ff3173a263d17128ccfef63893cc36742d754",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-17T13:46:23Z"
-    },
-    "1569119762": {
-      "version": 1,
-      "signature": "10ea9dcf701cdfbf27407392d9c27ca201fa1146ffa61dace07acdb8122c892b",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-17T13:46:23Z"
-    },
-    "1569119763": {
-      "version": 1,
-      "signature": "35aa3a14f2540fcfb9f6863e8b480f2fde3660d4cf71e62da585c153b0d1cc98",
-      "name": "",
-      "road_class": "track",
-      "last_edited_utc": "2026-10-17T13:46:23Z"
-    },
-    "1569126947": {
-      "version": 1,
-      "signature": "db3d1cc8176e6a31aca378aaffb7793336f287599984c661367f572f04b9dfac",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-17T14:15:05Z"
-    },
-    "1569126949": {
-      "version": 1,
-      "signature": "2038dcd8e482bef17cec35cffbe8e05602b1af7ba5b7296a8f50b4ef064fe39e",
-      "name": "",
-      "road_class": "unclassified",
-      "last_edited_utc": "2026-10-17T14:15:05Z"
-    },
-    "1569126950": {
-      "version": 1,
-      "signature": "73ffa225866b705a4df92d170a038f2eb0dabb225a910b3cedf149360fd6fed5",
-      "name": "",
-      "road_class": "track",
-      "last_edited_utc": "2026-10-17T14:15:05Z"
-    },
-    "1569136706": {
-      "version": 1,
-      "signature": "a98662d1e5673c2a0196ba77fd620af16aec1a603b5379552ced24e27ae6fdcb",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
-    },
-    "1569136708": {
-      "version": 1,
-      "signature": "c703b3e1aaf35a4059c4b3f67ab87651d2d4edc310731deba49ca52a28458e27",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
-    },
-    "1569136709": {
-      "version": 1,
-      "signature": "069e86cd5b3da4df6a458bb94f8fc4dc43433f88e8f3be17369ac5948e28bf1a",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
-    },
-    "1569136713": {
-      "version": 1,
-      "signature": "84056d57e5e42f857e412956d0e544438c7ba1c97ea3cd159728662dcfb4e7ae",
-      "name": "",
-      "road_class": "footway",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
-    },
-    "1569136714": {
-      "version": 1,
-      "signature": "2d08bbd6759b67e2f0e93bba636916b3e076426c37edc926f8a46df2bc0deb14",
-      "name": "",
-      "road_class": "footway",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
-    },
-    "1569136715": {
-      "version": 1,
-      "signature": "776f907c371f5d8289c7e289a24a0f8155fa26c1f3d2f26e3b75295a5cdce1dd",
-      "name": "",
-      "road_class": "footway",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
-    },
-    "1569136717": {
-      "version": 1,
-      "signature": "2206255160a39c8826d21fa98bb12eaee8633764bbfdc34d408c615dea2fd12e",
-      "name": "",
-      "road_class": "footway",
-      "last_edited_utc": "2026-10-17T14:32:13Z"
-    },
-    "1569328175": {
-      "version": 1,
-      "signature": "491aebca69cedb821434840020702a5c741ec1f78befae33689d6e98f73a9ad3",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569328176": {
-      "version": 1,
-      "signature": "6467c9ce0a05b32f386a45c5c226f0495fac1c5de03c1dd72b1e3b96508cc0c9",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569328177": {
-      "version": 1,
-      "signature": "1fc69337d29b4d4a32bcaadc34394a316a0f4b12b00c99ec5735e7d14991c5e9",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569328178": {
-      "version": 1,
-      "signature": "599b62a056d71da80601f9d984ed9f529d55da4b6d52be7ddde1a84bb41de004",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569328179": {
-      "version": 1,
-      "signature": "960998a80a768369d9eab4d9e83966c9802fead4c9b447f67f7189c3e2bd3564",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569328180": {
-      "version": 1,
-      "signature": "8f382e5bb389964c15381e1810b6645665b003f2671dd21f4381a5ef689b94a6",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569328181": {
-      "version": 1,
-      "signature": "d47e2e59528adcf9cdc02fee4bfa54e450a6e601b16a9b0fc0a73050a8bd77aa",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569328182": {
-      "version": 1,
-      "signature": "b657ce9fcc89d0a2ae1475ccf5d1ad0290f70104f6236630c192a00f0c056bd5",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569328183": {
-      "version": 1,
-      "signature": "4dbd28aeed839608c699d1be982bad6c119c884c42d1813c3455612c0882e016",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569328185": {
-      "version": 1,
-      "signature": "4a21cc7e9216f9affeb93528e5c2dcd89950c88ac4c2d09f16778e6c62ebc0c9",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:04:41Z"
-    },
-    "1569346935": {
-      "version": 1,
-      "signature": "61994d19577171aee466693ef1114754c6323dfe1b347bbd6cc551b00fd59b25",
-      "name": "",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:31:45Z"
-    },
-    "1569346937": {
-      "version": 1,
-      "signature": "4ccd2ad8ef50ae7f1a603ee847ae11a020a271fc78e4005591084a7826e9a6a8",
-      "name": "Dans Gallas trail",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:31:45Z"
-    },
-    "1569346938": {
-      "version": 1,
-      "signature": "3bdea7c99d48aff800e089c838aa2db0d03e3e20629e6602ccafa64701b9c2a6",
-      "name": "Dans Gallas trail",
-      "road_class": "path",
-      "last_edited_utc": "2026-10-18T07:31:45Z"
-    },
-    "1572350277": {
-      "version": 1,
-      "signature": "4050b16d72b6d22f494f01f26ce26b7c9e632dd327155f0548346fb98476915f",
-      "name": "",
-      "road_class": "residential",
-      "last_edited_utc": "2026-10-28T02:45:25Z"
-    },
-    "1572350440": {
-      "version": 1,
-      "signature": "70ef1db16857546d1ee93efbe67776e53279dd1e1b858eabbf0fceb179adb352",
-      "name": "",
-      "road_class": "service",
-      "last_edited_utc": "2026-10-28T02:47:43Z"
     }
   }
 }
